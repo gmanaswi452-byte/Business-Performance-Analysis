@@ -1,0 +1,15 @@
+1. West region leads sales and profit
+Insight: The West region generates the highest sales and profit among the four regions.
+Recommendation: Maintain the successful West-region strategy and identify which products and customers are driving its performance so the approach can be replicated in weaker regions.
+2. Technology is the strongest category
+Insight: Technology has the highest sales and is also the strongest contributor to profit among the three categories.
+Recommendation: Continue investing in high-performing technology products and ensure sufficient inventory for products with strong demand.
+3. Furniture has weaker profitability
+Insight: Furniture generates substantial sales but has considerably lower profit than Technology and Office Supplies.
+Recommendation: Review furniture discounts, product costs, and shipping expenses. Reduce excessive discounting on low-margin products.
+4. Sales increased strongly in the latest year
+Insight: Sales increased significantly in the latest year compared with the previous year.
+Recommendation: Investigate which regions, categories, and products contributed to the increase and use those patterns to support future growth.
+5. Some products require profitability monitoring
+Insight: High sales do not always mean high profit. Some products can generate substantial revenue while producing relatively low or negative profit.
+Recommendation: Identify low-profit products in the dashboard and review their pricing, discounts, and costs before continuing aggressive promotion.
